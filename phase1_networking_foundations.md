@@ -413,6 +413,8 @@ B → A:     ARP Reply:   «192.168.1.20 is at BB»                      (unicas
 | Target MAC | 6 | в request — нули |
 | Target IP | 4 | |
 
+![Структура ARP-пакета](https://ipcisco.com/wp-content/uploads/2018/10/arp-packet-format-ipcisco.jpg)
+
 #### Важные случаи и нюансы
 
 - **ARP-кэш.** Записи устаревают. Просмотр: `ip neigh` (Linux) или `arp -a`.
