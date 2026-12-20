@@ -322,6 +322,8 @@ bool parse_eth(const uint8_t* data, size_t len, EthernetHeader& out) {
   - `0` — адрес назначен производителем;
   - `1` — адрес задан локально (виртуальные интерфейсы, VM, контейнеры).
 
+![Структура MAC](https://www.kipis.ru/upload/images/MAC-adress.jpg)
+
 Классическая схема OUI-24 + 24-bit device identifier — распространённый вариант назначения адресов, но не универсальная структура всех MAC-адресов. Помимо этого варианта, MAC может быть:
 - Locally administered.
 - Randomized.
